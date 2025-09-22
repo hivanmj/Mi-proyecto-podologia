@@ -1,0 +1,1 @@
+// Placeholder for ver_imagenes.php

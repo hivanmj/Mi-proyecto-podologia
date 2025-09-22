@@ -1,0 +1,35 @@
+/* public/css/paciente.css */
+
+body {
+/*     background-color: #f8f9fa;
+    font-family: 'Segoe UI', sans-serif; */
+
+    background-image: url('..//../images/fondo_podologia.png'); /* Debes tener esta imagen en /public/images */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.panel-header {
+    background-color: #0d6efd;
+    color: white;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.card {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn-reservar {
+    background-color: #198754;
+    border: none;
+}
+.btn-reservar:hover {
+    background-color: #157347;
+}

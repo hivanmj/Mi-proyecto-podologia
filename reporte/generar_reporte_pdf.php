@@ -1,0 +1,1 @@
+// Placeholder for generar_reporte_pdf.php

@@ -1,0 +1,17 @@
+/* Fondo global y estilos generales */
+body {
+    background-image: url('../images/fondo_podologia.png'); /* ruta de tu imagen */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+/* Fondo semitransparente para contenido */
+.container, .tab-content, .card {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
